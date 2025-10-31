@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-18T13:47:13 IST" name="Default suite" finished-at="2025-10-18T13:47:50 IST" duration-ms="37447">
+    <groups>
+    </groups>
+    <test started-at="2025-10-18T13:47:13 IST" name="Default test" finished-at="2025-10-18T13:47:50 IST" duration-ms="37447">
+      <class name="TestCaseRepo.TC_003">
+        <test-method is-config="true" signature="createDBConnection()[pri:0, instance:TestCaseRepo.TC_003@4e08711f]" started-at="2025-10-18T13:47:13 IST" name="createDBConnection" finished-at="2025-10-18T13:47:13 IST" duration-ms="12" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createDBConnection -->
+        <test-method is-config="true" signature="launchBrowser(java.lang.String)[pri:0, instance:TestCaseRepo.TC_003@4e08711f]" started-at="2025-10-18T13:47:13 IST" name="launchBrowser" finished-at="2025-10-18T13:47:17 IST" duration-ms="3693" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method is-config="true" signature="loginBrowser()[pri:0, instance:TestCaseRepo.TC_003@4e08711f]" started-at="2025-10-18T13:47:17 IST" name="loginBrowser" finished-at="2025-10-18T13:47:17 IST" duration-ms="466" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginBrowser -->
+        <test-method signature="LE_003()[pri:0, instance:TestCaseRepo.TC_003@4e08711f]" started-at="2025-10-18T13:47:17 IST" name="LE_003" finished-at="2025-10-18T13:47:47 IST" duration-ms="29520" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LE_003 -->
+        <test-method is-config="true" signature="logoutOperation()[pri:0, instance:TestCaseRepo.TC_003@4e08711f]" started-at="2025-10-18T13:47:47 IST" name="logoutOperation" finished-at="2025-10-18T13:47:50 IST" duration-ms="3177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutOperation -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:TestCaseRepo.TC_003@4e08711f]" started-at="2025-10-18T13:47:50 IST" name="closeBrowser" finished-at="2025-10-18T13:47:50 IST" duration-ms="528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="closeDBConnection()[pri:0, instance:TestCaseRepo.TC_003@4e08711f]" started-at="2025-10-18T13:47:51 IST" name="closeDBConnection" finished-at="2025-10-18T13:47:51 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeDBConnection -->
+      </class> <!-- TestCaseRepo.TC_003 -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
